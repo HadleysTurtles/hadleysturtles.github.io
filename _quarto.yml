@@ -1,5 +1,6 @@
 project:
   type: website
+  output-dir: docs # added this 
 
 website:
   title: "Hadleys_Website"
@@ -11,7 +12,7 @@ website:
 
 format:
   html:
-    theme: dark
+    theme: cosmo
     css: styles.css
     toc: true
 
