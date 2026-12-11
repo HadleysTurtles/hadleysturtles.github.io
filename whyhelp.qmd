@@ -10,7 +10,7 @@ The other two have much smaller ranges. Kemp's Ridleys, the smallest sea turtles
 
 ![A green sea turtle taking a swim. Photo: Randall Ruiz / Unsplash](images/turtle_1.jpg){width=50% fig-align="center"}
 
-You can find sea turtles near beaches, in coastal bays, around coral reefs, and grazing in seagrass beds. They're world-class travelers. They swim thousands of miles over their lifetimes. In fact, female sea turtles return to the beaches where they were born to lay their own eggs. But all that traveling comes with danger. Sea turtles are vulnerable to fishing nets, boat routes, and crowded coastlines.
+You can find sea turtles near beaches, in coastal bays, around coral reefs, and grazing in seagrass beds. They're world-class travelers. They swim thousands of miles over their lifetimes. In fact, female sea turtles return to the beaches where they were born to lay their own eggs. Although, all that traveling comes with danger. Sea turtles are vulnerable to fishing nets, boat routes, and crowded coastlines.
 
 ## Why Sea Turtles Matter to the Environment
 
@@ -55,11 +55,11 @@ Data from: [WWF](https://www.worldwildlife.org/species/sea-turtle/) and [IUCN](h
 
 ## The Biggest Threats
 
-The biggest threat to sea turtles are human beings. But since we caused the problem, that means we can also help fix it.
+The biggest threat to sea turtles are human beings. All is not lost though, since we caused the problem, that means we can also help fix it.
 
 **1. Fishing Nets and Hooks**
 
-Sea turtles breathe air just like us. But when they get caught in fishing nets, they can drown or get hurt. Luckily, special escape hatches called [turtle excluder devices (TEDs)](https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices) can be added to nets. TEDs act as small gates that let a trapped turtle escape. They help, but fishing nets are still a major threat to sea turtles.
+Sea turtles breathe air just like us. Although when they get caught in fishing nets, they can drown or get hurt. Luckily, special escape hatches called [turtle excluder devices (TEDs)](https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices) can be added to nets. TEDs act as small gates that let a trapped turtle escape. They help, but fishing nets are still a major threat to sea turtles.
 
 **2. Plastic and Trash**
 
@@ -68,7 +68,7 @@ To a hungry sea turtle, a floating plastic bag or balloon looks like a jellyfish
 
 **3. Bright Lights on the Beach**
 
-Baby sea turtles find the ocean by crawling toward the brightest horizon, which is normally moonlight shining on the water. But lights from homes, hotels, and streets can trick them into crawling inland instead. When this happens, baby sea turtles get lost, dry out, get eaten, or get hit by cars. ([Sea Turtle Conservancy](https://conserveturtles.org/threat/artificial-lighting/))
+Baby sea turtles find the ocean by crawling toward the brightest horizon, which is normally moonlight shining on the water. Although the lights from homes, hotels, and streets can trick them into crawling inland instead. When this happens, baby sea turtles get lost, dry out, get eaten, or get hit by cars. ([Sea Turtle Conservancy](https://conserveturtles.org/threat/artificial-lighting/))
 
 **4. Hunting and Egg Collecting**
 
