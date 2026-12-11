@@ -1,7 +1,7 @@
-## [Hadley's Turtles Website](https://hadleysturtles.github.io)
+### [Hadley's Turtles](https://hadleysturtles.github.io)
 
-A donation hub to help protect sea turtles, founded by Hadley.
+A website and donation hub to help protect sea turtles.
 
-Built with [Quarto](https://quarto.org/docs/websites/), hosted on GitHub Pages, design inspired by Sam Csik's [Quarto website tutorial](https://samanthacsik.github.io/RLadiesSB-quarto-websites)
+Built with [Quarto](https://quarto.org/docs/websites/), hosted on [GitHub Page](https://docs.github.com/en/pages), design inspired by Sam Csik's [Quarto website tutorial](https://samanthacsik.github.io/RLadiesSB-quarto-websites)
 
 
