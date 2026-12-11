@@ -1,5 +1,5 @@
 ---
-title: "Lets Learn More About Sea Turtles"
+title: "Let's Learn More About Sea Turtles"
 ---
 
 ## Where Sea Turtles Live
@@ -10,17 +10,17 @@ The other two have much smaller ranges. Kemp's Ridleys, the smallest sea turtles
 
 ![A green sea turtle taking a swim. Photo: Randall Ruiz / Unsplash](images/turtle_1.jpg){width=50% fig-align="center"}
 
-You can find sea turtles near beaches, in coastal bays, around coral reefs, and grazing in seagrass beds. They're world-class travelers. They swim thousands of miles over their lifetimes. In fact, Female sea turtles return to the beaches where they born to lay their own eggs. Although all the traveling comes with danger. Sea turtles are vulnerable to fishing nets, boat routes, and crowded coastlines.
+You can find sea turtles near beaches, in coastal bays, around coral reefs, and grazing in seagrass beds. They're world-class travelers. They swim thousands of miles over their lifetimes. In fact, female sea turtles return to the beaches where they were born to lay their own eggs. But all that traveling comes with danger. Sea turtles are vulnerable to fishing nets, boat routes, and crowded coastlines.
 
 ## Why Sea Turtles Matter to the Environment
 
 Sea turtles are really, really, really important to our environment and ecosystem for the following reasons:
 
-**1. Maintaining Sea Grass Beds**  
+**1. Maintaining Seagrass Beds**  
 Green sea turtles eat seagrass, which helps maintain the seagrass beds at the bottom of our oceans. Without the constant grazing (kind of like cows 🐮), seagrass beds would become overgrown, obstruct currents, shade the bottom, and disrupt the habitat by increasing territory for slime molds. Older parts of seagrass beds tend to get covered in microorganisms, algae, invertebrates, and fungi. ([Oceana](https://oceana.org/wp-content/uploads/sites/18/Why_Healthy_Oceans_Need_Sea_Turtles_0.pdf))
 
 **2. Help the Coral Reefs**  
-Sea turtles, more specifically the hawksbill turtle, love eating marine sponges. This helps maintain the species composition and distribution of sponges within the coral reef. By maintaining the sponge population, this allows the coral to have space to grow and colonize. With coral reefs degrading, this is very important for keeping reefs healthy. ([Oceana](https://oceana.org/wp-content/uploads/sites/18/Why_Healthy_Oceans_Need_Sea_Turtles_0.pdf))
+Sea turtles, more specifically the hawksbill turtle, love eating marine sponges. This helps maintain the species composition and distribution of sponges within the coral reef. Keeping the sponge population in check gives the coral space to grow and colonize. With coral reefs degrading, this is very important for keeping reefs healthy. ([Oceana](https://oceana.org/wp-content/uploads/sites/18/Why_Healthy_Oceans_Need_Sea_Turtles_0.pdf))
 
 **3. Help Beach Dunes Thrive**  
 Sea turtle eggs affect the vegetation by supplying a concentrated source of high-quality nutrients. The nutrients from the eggs support the continued growth of vegetation. ([Oceana](https://oceana.org/wp-content/uploads/sites/18/Why_Healthy_Oceans_Need_Sea_Turtles_0.pdf))
@@ -32,13 +32,13 @@ Sea turtles like the loggerhead, green, and leatherback love to eat jellyfish. I
 Sea turtle shells are like floating islands for tiny animals. Scientists studying loggerhead sea turtles found one turtle carrying more than 146,000 tiny creatures on its shell, including worms, shrimp, and other critters too small to see! As sea turtles travel thousands of miles, they carry these little hitchhikers with them. ([Florida State University](https://www.eurekalert.org/news-releases/793727))
 
 
-![A Green sea turtle taking well-deserved nap on a beach. Photo: Griffin Wooldridge / Unsplash](images/turtle_3.jpg){width=50% fig-align="center"}
+![A green sea turtle taking well-deserved nap on a beach. Photo: Griffin Wooldridge / Unsplash](images/turtle_3.jpg){width=50% fig-align="center"}
 
 
-## How are the Sea Turtles Doing
+## How are the Sea Turtles Doing?
 
 
-Sadly, six of these seven species are threatened with extinction on the IUCN Red List, the global scorecard for endangered animals.
+Sadly, six of the seven species are threatened with extinction on the IUCN Red List, the global scorecard for endangered animals.
 
 
 | Species       | Scientific Name          | IUCN Red List Status                         |
@@ -59,25 +59,25 @@ The biggest threat to sea turtles are human beings. But since we caused the prob
 
 **1. Fishing Nets and Hooks**
 
-Sea turtles breathe air just like us. Although, when they get caught in fishing nets, they can drown or get hurt. Luckily, special escape hatches called [turtle excluder devices (TEDs)](https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices) can be added to nets. TEDs act as small gates that let a trapped turtle escape. They help, but fishing nets are still a major threat to sea turtles.
+Sea turtles breathe air just like us. But when they get caught in fishing nets, they can drown or get hurt. Luckily, special escape hatches called [turtle excluder devices (TEDs)](https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices) can be added to nets. TEDs act as small gates that let a trapped turtle escape. They help, but fishing nets are still a major threat to sea turtles.
 
 **2. Plastic and Trash**
 
-To a hungry sea turtle, a floating plastic bag or balloon looks like a jellyfish, and turtles can't tell the difference until it's too late. Fishing line can also wrap around their flippers and necks, and even small things like plastic straws can have a devastating effect on them. [SWOT](https://www.seaturtlestatus.org/sea-turtles-plastic-pollution) [4Ocean](https://www.4ocean.com/blogs/notebook/how-a-small-swap-saves-sea-turtles-1?srsltid=AY6E963BH5zuKDerM6DiMTPNpFnHNbsO7MWHnCv1ExK-c1E5jMLyVjoP)
+To a hungry sea turtle, a floating plastic bag or balloon looks like a jellyfish, and turtles can't tell the difference until it's too late. Fishing line can also wrap around their flippers and necks, and even small things like plastic straws can have a devastating effect on them. ([SWOT](https://www.seaturtlestatus.org/sea-turtles-plastic-pollution)) ([4Ocean](https://www.4ocean.com/blogs/notebook/how-a-small-swap-saves-sea-turtles-1?srsltid=AY6E963BH5zuKDerM6DiMTPNpFnHNbsO7MWHnCv1ExK-c1E5jMLyVjoP))
 
 
 **3. Bright Lights on the Beach**
 
-Baby sea turtles find the ocean by crawling toward the brightest horizon, which is normally moonlight shining on the water. Although, lights from homes, hotels, and/or streets, trick sea turtles into crawling inland instead. When this happens baby sea turtles get lost, dry out, get eaten, or can be hit by cars. [Sea Turtle Conservancy](https://conserveturtles.org/threat/artificial-lighting/)
+Baby sea turtles find the ocean by crawling toward the brightest horizon, which is normally moonlight shining on the water. But lights from homes, hotels, and streets can trick them into crawling inland instead. When this happens, baby sea turtles get lost, dry out, get eaten, or get hit by cars. ([Sea Turtle Conservancy](https://conserveturtles.org/threat/artificial-lighting/))
 
 **4. Hunting and Egg Collecting**
 
-Central America and Asia communities considered sea turtles as a food source. Hunters search nesting beaches taking mother turtles and her eggs. [Sea Turtle Conservancy](https://conserveturtles.org/threat/harvest-for-consumption/)
+Some communities in Central America and Asia consider sea turtles a food source. Hunters search nesting beaches, taking mother turtles and their eggs.([Sea Turtle Conservancy](https://conserveturtles.org/threat/harvest-for-consumption/))
 
 **5. A Warming Planet**
 
-One interesting fact about sea turtles, temperature directly affect the sex of the turtle. If the sands are warm, the turtle egg will produce a female turtle. And cooler sands produce a male. As climate change progresses, the beaches will become hotter and more females will be hatched and fewer males. Which could lead to drastic drops in populations. 
-[National Geographic](https://www.nationalgeographic.com/science/article/australia-green-sea-turtles-turning-female-climate-change-raine-island-sex-temperature)
+One interesting fact about sea turtles, temperature directly affects the sex of the turtle. If the sands are warm, the turtle egg will produce a female turtle, and cooler sands produce a male. As climate change progresses, the beaches will become hotter and more females and fewer males will hatch, which could lead to drastic drops in populations. 
+([National Geographic](https://www.nationalgeographic.com/science/article/australia-green-sea-turtles-turning-female-climate-change-raine-island-sex-temperature))
 
 
 
