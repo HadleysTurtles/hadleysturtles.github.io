@@ -1,9 +1,23 @@
 ---
-title: "About"
+title: "About Hadley"
 ---
 
-About this site
+Hadley is 9 years old, in fourth grade, and already helping to protect sea turtles 🐢. 
 
-```{r}
-1 + 1
-```
+To help, she started her own candle making company and began selling candles to friends and family to gather funds to donate to protecting sea turtles. 
+
+Now she's taking her mission online. Hadley is the founder of **Hadley's Turtles** and her mission is to share her love of sea turtles, show people how they can help, and grow the movement one turtle at a time.
+
+You don't have to be a grown-up to change the world. Hadley's proof.
+
+
+
+
+::: {.turtle-lane}
+[🐢 🐢 🐢 🐢 🐢 🐢 🐢 🐢 🐢]{.swimming-turtle}
+:::
+
+
+::: {style="text-align: center;"}
+[Donate Now 🐢](howto.qmd){.donate-btn}
+:::

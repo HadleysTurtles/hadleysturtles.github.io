@@ -3,18 +3,26 @@ project:
   output-dir: docs # added this 
 
 website:
-  title: "Hadleys_Website"
+  title: "Hadley's Turtles"
+  back-to-top-navigation: true
+  page-footer:
+    center: "© 2026 Hadley's Turtles"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
       - about.qmd
+      - href: whyhelp.qmd
+        text: Why Sea Turtles Need Our Help
+      - howto.qmd
+      - acknowledge.qmd
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
-    toc: true
+    theme:
+      - cosmo
+      - styles.scss
+    toc: false
+    page-layout: full
+    mainfont: Quicksand
 
-editor: visual
+editor: source
 

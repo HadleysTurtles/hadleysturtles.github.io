@@ -1,1 +1,52 @@
-/* css styles */
+/*-- scss:defaults --*/
+
+
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* fig name */
+figcaption {
+  font-size: 0.85em;
+  color: #6c757d;
+}
+
+/* Center captions under images */
+.quarto-figure figcaption {
+  text-align: center;
+  font-size: 0.85em;
+  color: #6c757d;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Rounded corners on images */
+.quarto-figure img {
+  border-radius: 12px;
+}
+
+/* Colored status badges */
+.status {
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border-radius: 5px;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: white;
+}
+.cr { background: #c0392b; }  /* Critically Endangered: red */
+.vu { background: #e67e22; }  /* Vulnerable: orange */
+.lc { background: #27ae60; }  /* Least Concern: green */

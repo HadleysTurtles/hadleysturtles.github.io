@@ -1,0 +1,45 @@
+---
+title: "Resources & Acknowledgements"
+
+---
+
+Thank you to everyone who helped bring Hadley's Turtles to life! 🐢
+
+:::: {.columns}
+
+::: {.column width="55%"}
+
+## Our Team
+
+- **Founder:** Hadley Hurford
+- **Communications Director:** Noah Hurford
+- **Site Maintainer:** Nicholas Vietto
+
+## Photography
+
+A special thanks to these photographers, whose photos appear on this site:
+
+- Francisco Davids
+- Randall Ruiz
+- Griffin Wooldridge
+- Jesse Schoff
+- Marc-Andre Julien
+
+## Resources
+
+- [WWF: Sea Turtles](https://www.worldwildlife.org/species/sea-turtle/)
+- [NOAA Fisheries](https://www.fisheries.noaa.gov/sea-turtles#overview)
+- [SEE Turtles](https://www.seeturtles.org/)
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="40%"}
+
+![Photo: Marc-Andre Julien / Unsplash](images/turtle_2.jpg){fig-alt="Dozens of sea turtle hatchlings crawling across the sand toward the waves"}
+
+:::
+
+::::
