@@ -1,6 +1,6 @@
-Website for Hadley's Turtles
+Website for Hadley's Turtles - a donation hub to help protect sea turtles
 
-Website created using [Quarto](https://quarto.org/docs/websites/) with [this](https://samanthacsik.github.io/RLadiesSB-quarto-websites/#additional-configs) tutorial
+Created using [Quarto](https://quarto.org/docs/websites/) with [this](https://samanthacsik.github.io/RLadiesSB-quarto-websites/#additional-configs) tutorial
 
 
 
