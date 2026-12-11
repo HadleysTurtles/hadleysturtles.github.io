@@ -1,0 +1,113 @@
+/*-- scss:defaults --*/
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+$font-family-sans-serif: "Quicksand", sans-serif;
+
+// Colors
+$ocean-navy: #0B3C5D;
+$sea-teal:   #127475;
+$sand:       #FAF8F3;
+$charcoal:   #2F3A40;
+$aqua:       #9AD1D4;
+
+// Sass vars
+$navbar-bg:      $ocean-navy;
+$navbar-fg:      #FFFFFF;
+$navbar-hl:      $aqua;
+$body-bg:        $sand;
+$body-color:     $charcoal;
+$headings-color: $ocean-navy;
+$link-color:     $sea-teal;
+$primary:        $sea-teal;
+$footer-bg:      $ocean-navy;
+$footer-fg:      #FFFFFF;
+
+
+/*-- scss:rules --*/
+
+
+// walking turtle 
+
+.turtle-lane {
+  overflow: hidden;      // hide the turtle when it swims past the edge
+  white-space: nowrap;   // keep the turtle on one line
+}
+
+.swimming-turtle {
+  display: inline-block;               // flips turtle 
+  font-size: 3rem;                   // bigger turtle
+  transform: scaleX(-1);               // flips 
+  animation: move 15s linear infinite; // moves over 15 seconds, infinite
+}
+
+@keyframes move {
+  from { margin-left: -40rem; }  // start just off the left edge
+  to   { margin-left: 100%; }   // end just past the right edge
+}
+
+
+// button (Primary)
+
+.donate-btn {
+  display: inline-block;        // lets the link have padding like a button
+  background: $sea-teal;        // button color
+  color: #FFFFFF !important;    // white text
+  padding: 0.75em 1.75em;       // space inside the button
+  border-radius: 8px;           // rounded corners
+  font-weight: 700;             // bold text
+  text-decoration: none;        // removes the link underline
+}
+
+.donate-btn:hover {
+  background: $ocean-navy;      // darker color when the mouse is over it
+}
+
+// button (secondary)
+.donate-btn-secondary {
+  display: inline-block;
+  background: $ocean-navy;
+  color: #FFFFFF !important;
+  padding: 0.75em 1.75em;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.donate-btn-secondary:hover {
+  background: $sea-teal;        // switches to teal when the mouse is over it
+}
+
+// spacing things
+
+/* fig name */
+figcaption {
+  font-size: 0.85em;
+  color: #6c757d;
+}
+
+/* Center captions under images */
+.quarto-figure figcaption {
+  text-align: center;
+  font-size: 0.85em;
+  color: #6c757d;
+}
+
+
+/* Rounded corners on images */
+.quarto-figure img {
+  border-radius: 12px;
+}
+
+/* Colored status badges */
+.status {
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border-radius: 5px;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: white;
+}
+.cr { background: #c0392b; }  /* Critically Endangered: red */
+.vu { background: #e67e22; }  /* Vulnerable: orange */
+.lc { background: #27ae60; }  /* Least Concern: green */
