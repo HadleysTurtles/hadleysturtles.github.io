@@ -1,8 +1,10 @@
 /*-- scss:defaults --*/
 
+
 // Fonts
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
-$font-family-sans-serif: "Quicksand", sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito:wght@400;700&display=swap');
+$headings-font-family: "Lora", serif;
+$font-family-sans-serif: "Nunito", sans-serif;
 
 // Colors
 $ocean-navy: #0B3C5D;
@@ -27,43 +29,42 @@ $footer-fg:      #FFFFFF;
 /*-- scss:rules --*/
 
 
-// walking turtle 
+/*  walking turtle */
 
 .turtle-lane {
-  overflow: hidden;      // hide the turtle when it swims past the edge
-  white-space: nowrap;   // keep the turtle on one line
+  overflow: hidden;      /*  hide the turtle when close to the edge*/
+  white-space: nowrap;   /*keep the turtle on oneline */
 }
 
 .swimming-turtle {
-  display: inline-block;               // flips turtle 
-  font-size: 3rem;                   // bigger turtle
-  transform: scaleX(-1);               // flips 
-  animation: move 15s linear infinite; // moves over 15 seconds, infinite
+  display: inline-block;   /* lets the turtle move and flip */
+  font-size: 3rem;       /*bigger turtle*/
+  transform: scaleX(-1);    /*flips */
+  animation: move 15s linear infinite; /* moves over 15 seconds, infinite */
 }
 
 @keyframes move {
-  from { margin-left: -40rem; }  // start just off the left edge
-  to   { margin-left: 100%; }   // end just past the right edge
+  from { margin-left: -40rem; }  /* start */
+  to   { margin-left: 100%; }    /* end */
 }
 
-
-// button (Primary)
+/* button (Primary)*/
 
 .donate-btn {
-  display: inline-block;        // lets the link have padding like a button
-  background: $sea-teal;        // button color
-  color: #FFFFFF !important;    // white text
-  padding: 0.75em 1.75em;       // space inside the button
-  border-radius: 8px;           // rounded corners
-  font-weight: 700;             // bold text
-  text-decoration: none;        // removes the link underline
+  display: inline-block;        
+  background: $sea-teal;        
+  color: #FFFFFF !important;   
+  padding: 0.75em 1.75em;       
+  border-radius: 8px;          
+  font-weight: 700;            
+  text-decoration: none;      
 }
 
 .donate-btn:hover {
-  background: $ocean-navy;      // darker color when the mouse is over it
+  background: $ocean-navy;  
 }
 
-// button (secondary)
+/* button (secondary) */
 .donate-btn-secondary {
   display: inline-block;
   background: $ocean-navy;
@@ -75,10 +76,12 @@ $footer-fg:      #FFFFFF;
 }
 
 .donate-btn-secondary:hover {
-  background: $sea-teal;        // switches to teal when the mouse is over it
+  background: $sea-teal; /* change color */
 }
 
-// spacing things
+
+
+/* spacing things */
 
 /* fig name */
 figcaption {
@@ -108,6 +111,6 @@ figcaption {
   font-weight: 600;
   color: white;
 }
-.cr { background: #c0392b; }  /* Critically Endangered: red */
-.vu { background: #e67e22; }  /* Vulnerable: orange */
-.lc { background: #27ae60; }  /* Least Concern: green */
+.cr { background: #c0392b; }  
+.vu { background: #e67e22; }  
+.lc { background: #27ae60; }  

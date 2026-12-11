@@ -14,8 +14,7 @@ Hadley's Turtles is a donation hub for anyone who wants to help protect sea turt
 
 **Our mission** is to connect people with trusted sea turtle conservation efforts, raise awareness of the threats these animals face, and inspire others, of any age, to help protect them.
 
-Want to give? Visit our [How to Donate](howto.qmd) page. We link you straight to the Sea Turtle Conservancy, a trusted sea turtle charity, so your donation goes to them, not through us.
-
+Want to give? Visit our [How to Donate](howto.qmd) page. We link you straight to the Sea Turtle Conservancy, a trusted sea turtle charity.
 
 
 
