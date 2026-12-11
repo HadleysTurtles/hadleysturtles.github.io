@@ -14,10 +14,7 @@ website:
         text: Why Sea Turtles Need Our Help
       - howto.qmd
       - acknowledge.qmd
-    right:
-      - icon: github
-        href: https://github.com/HadleysTurtles/hadleysturtles.github.io
-        aria-label: GitHub
+
 format:
   html:
     theme:
