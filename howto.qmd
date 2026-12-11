@@ -22,11 +22,11 @@ After donating, fill out the form below so Hadley can keep track of how much we'
 
 
 ```{=html}
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfiJHPY68sMeMkh_OaiOeVcPFr-67ejGTIUZN1WcsGgm6cDtg/viewform?usp=header"
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfiJHPY68sMeMkh_OaiOeVcPFr-67ejGTIUZN1WcsGgm6cDtg/viewform?embedded=true"
         width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0">
   Loading…
 </iframe>
 ```
 
 
-# Thank you for helping! 
+## Thank you for helping! 
