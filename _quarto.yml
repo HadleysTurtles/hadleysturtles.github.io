@@ -4,6 +4,8 @@ project:
 
 website:
   title: "Hadley's Turtles"
+  google-analytics: "G-GLZH9DK8RD"
+  cookie-consent: true
   back-to-top-navigation: true
   page-footer:
     center: "© 2026 Hadley's Turtles"
