@@ -646,6 +646,14 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     </div>
   </div>
 </footer>
+<script>
+window.addEventListener("load", function () {
+  var title = document.querySelector(".cc-nb-title");
+  var text = document.querySelector(".cc-nb-text");
+  if (title) title.textContent = "We use cookies";
+  if (text) text.textContent = "We use Google Analytics cookies to see how many people visit. We don't show ads. You can say no and still use the whole site.";
+});
+</script>
 
 
 
